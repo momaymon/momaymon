@@ -40,6 +40,7 @@ struct Guy {
 | [**esp32-dht22-gsheet-logger**](https://github.com/momaymon/esp32-dht22-gsheet-logger) | 📗 Logs readings to Google Sheets every 4 hours · บันทึกลง Google Sheets อัตโนมัติ |
 | [**esp32-cyd-mq2**](https://github.com/momaymon/esp32-cyd-mq2) | 🔥 Gas & smoke monitor with alerts and a history graph · เครื่องวัดแก๊สและควัน |
 | [**esp32-cyd-claude-usage**](https://github.com/momaymon/esp32-cyd-claude-usage) | 🤖 Desk display for Claude usage limits · จอแสดงการใช้งาน Claude |
+| [**esp32-intro-video**](https://github.com/momaymon/esp32-intro-video) | 🎬 Python scripts that render a Thai 'What is ESP32?' explainer video with TTS and subtitles · สร้างวิดีโอสอน ESP32 สำหรับมือใหม่ |
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" alt="📊" /> Activity
 
