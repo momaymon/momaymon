@@ -1,5 +1,7 @@
 <h2>Hi, I'm Guy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="40" alt="👋" /></h2>
 
+<a href="https://github.com/momaymon"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00979D&width=520&lines=IoT+%26+Embedded+Developer;ESP32+%C2%B7+micro%3Abit+%C2%B7+Raspberry+Pi;Smart+Farm+%C2%B7+Monitoring+Dashboards" alt="IoT &amp; Embedded Developer · ESP32 · Smart Farm" /></a>
+
 <img align="right" src="icons/iot-board.svg" width="260" alt="Animated ESP32 board reading a sensor and sending data over WiFi" />
 
 <p>
